@@ -1,0 +1,21 @@
+# ESP-IDF build output
+/build/
+
+# ESP-IDF managed components (fetched from component registry via dependencies.lock)
+/managed_components/
+
+# sdkconfig is generated from sdkconfig.defaults; keep defaults, ignore the generated file
+/sdkconfig
+/sdkconfig.old
+
+# Caches
+/.cache/
+
+# Claude Code local settings
+/.claude/settings.local.json
+
+# Editor / OS
+*.swp
+*.swo
+*~
+.DS_Store
